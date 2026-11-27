@@ -1,0 +1,254 @@
+{
+  "year": 2027,
+  "generated_with": "Automation (an LLM agent system) researched the sources and wrote this file; scripts/validate_data.py recomputes every computed date. Not an official government product and not human-curated.",
+  "disclaimer": "Dates may change by government decree. Check the official source before relying on them.",
+  "countries": [
+    {
+      "code": "US",
+      "name": "United States (federal holidays)",
+      "language": "en",
+      "last_updated": "2026-10-12",
+      "sources": [
+        {"name": "5 U.S. Code 6103 - Holidays", "publisher": "United States Code (Office of the Law Revision Counsel text mirrored by Cornell LII)", "legal_reference": "5 U.S.C. 6103(a)", "url": "https://www.law.cornell.edu/uscode/text/5/6103"},
+        {"name": "Federal holidays", "publisher": "U.S. Office of Personnel Management", "legal_reference": "5 U.S.C. 6103(a); OPM federal holiday schedule", "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/"}
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "local_name": "New Year's Day", "english_name": "New Year's Day", "basis": "fixed", "rule": "January 1", "status": "confirmed"},
+        {"date": "2027-01-18", "local_name": "Birthday of Martin Luther King, Jr.", "english_name": "Martin Luther King Jr. Day", "basis": "computed", "rule": "third Monday of January", "status": "confirmed"},
+        {"date": "2027-02-15", "local_name": "Washington's Birthday", "english_name": "Presidents Day", "basis": "computed", "rule": "third Monday of February", "status": "confirmed"},
+        {"date": "2027-05-31", "local_name": "Memorial Day", "english_name": "Memorial Day", "basis": "computed", "rule": "last Monday of May", "status": "confirmed"},
+        {"date": "2027-06-19", "local_name": "Juneteenth National Independence Day", "english_name": "Juneteenth", "basis": "fixed", "rule": "June 19", "status": "confirmed", "note": "Falls on a Saturday; federal employees observe it on Friday, June 18."},
+        {"date": "2027-07-04", "local_name": "Independence Day", "english_name": "Independence Day", "basis": "fixed", "rule": "July 4", "status": "confirmed", "note": "Falls on a Sunday; federal employees observe it on Monday, July 5."},
+        {"date": "2027-09-06", "local_name": "Labor Day", "english_name": "Labor Day", "basis": "computed", "rule": "first Monday of September", "status": "confirmed"},
+        {"date": "2027-10-11", "local_name": "Columbus Day", "english_name": "Columbus Day", "basis": "computed", "rule": "second Monday of October", "status": "confirmed"},
+        {"date": "2027-11-11", "local_name": "Veterans Day", "english_name": "Veterans Day", "basis": "fixed", "rule": "November 11", "status": "confirmed"},
+        {"date": "2027-11-25", "local_name": "Thanksgiving Day", "english_name": "Thanksgiving Day", "basis": "computed", "rule": "fourth Thursday of November", "status": "confirmed"},
+        {"date": "2027-12-25", "local_name": "Christmas Day", "english_name": "Christmas Day", "basis": "fixed", "rule": "December 25", "status": "confirmed", "note": "Falls on a Saturday; federal employees observe it on Friday, December 24."}
+      ]
+    },
+    {
+      "code": "GB",
+      "name": "United Kingdom (England and Wales)",
+      "language": "en",
+      "last_updated": "2026-10-12",
+      "sources": [
+        {"name": "UK bank holidays (England and Wales)", "publisher": "GOV.UK", "legal_reference": "Banking and Financial Dealings Act 1971, section 1 and Schedule 1", "url": "https://www.gov.uk/bank-holidays"},
+        {"name": "Banking and Financial Dealings Act 1971, Schedule 1", "publisher": "legislation.gov.uk", "legal_reference": "Banking and Financial Dealings Act 1971, Schedule 1", "url": "https://www.legislation.gov.uk/ukpga/1971/80/schedule/1"}
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "local_name": "New Year's Day", "english_name": "New Year's Day", "basis": "fixed", "rule": "January 1", "status": "confirmed"},
+        {"date": "2027-03-26", "local_name": "Good Friday", "english_name": "Good Friday", "basis": "computed", "rule": "Easter-2", "status": "confirmed"},
+        {"date": "2027-03-29", "local_name": "Easter Monday", "english_name": "Easter Monday", "basis": "computed", "rule": "Easter+1", "status": "confirmed"},
+        {"date": "2027-05-03", "local_name": "Early May bank holiday", "english_name": "Early May bank holiday", "basis": "computed", "rule": "first Monday of May", "status": "confirmed"},
+        {"date": "2027-05-31", "local_name": "Spring bank holiday", "english_name": "Spring bank holiday", "basis": "computed", "rule": "last Monday of May", "status": "confirmed"},
+        {"date": "2027-08-30", "local_name": "Summer bank holiday", "english_name": "Summer bank holiday", "basis": "computed", "rule": "last Monday of August", "status": "confirmed"},
+        {"date": "2027-12-27", "local_name": "Christmas Day (substitute day)", "english_name": "Christmas Day (substitute day)", "basis": "computed", "rule": "Substitute day for December 25 falling on a weekend (+2 days)", "status": "confirmed", "note": "Christmas Day is a Saturday; GOV.UK lists Monday 27 December as the substitute day."},
+        {"date": "2027-12-28", "local_name": "Boxing Day (substitute day)", "english_name": "Boxing Day (substitute day)", "basis": "computed", "rule": "Substitute day for December 26 falling on a weekend (+2 days)", "status": "confirmed", "note": "Boxing Day is a Sunday; GOV.UK lists Tuesday 28 December as the substitute day."}
+      ]
+    },
+    {
+      "code": "MX",
+      "name": "Mexico",
+      "language": "es",
+      "last_updated": "2026-10-12",
+      "sources": [
+        {"name": "Ley Federal del Trabajo, artículo 74 (días de descanso obligatorio)", "publisher": "Cámara de Diputados del H. Congreso de la Unión", "legal_reference": "Ley Federal del Trabajo, art. 74", "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf"}
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "local_name": "Año Nuevo", "english_name": "New Year's Day", "basis": "fixed", "rule": "January 1", "status": "confirmed"},
+        {"date": "2027-02-01", "local_name": "Día de la Constitución", "english_name": "Constitution Day", "basis": "computed", "rule": "first Monday of February", "status": "confirmed"},
+        {"date": "2027-03-15", "local_name": "Natalicio de Benito Juárez", "english_name": "Benito Juárez's Birthday", "basis": "computed", "rule": "third Monday of March", "status": "confirmed"},
+        {"date": "2027-05-01", "local_name": "Día del Trabajo", "english_name": "Labour Day", "basis": "fixed", "rule": "May 1", "status": "confirmed"},
+        {"date": "2027-09-16", "local_name": "Día de la Independencia", "english_name": "Independence Day", "basis": "fixed", "rule": "September 16", "status": "confirmed"},
+        {"date": "2027-11-15", "local_name": "Día de la Revolución", "english_name": "Revolution Day", "basis": "computed", "rule": "third Monday of November", "status": "confirmed"},
+        {"date": "2027-12-25", "local_name": "Navidad", "english_name": "Christmas Day", "basis": "fixed", "rule": "December 25", "status": "confirmed"}
+      ]
+    },
+    {
+      "code": "AR",
+      "name": "Argentina",
+      "language": "es",
+      "last_updated": "2026-10-12",
+      "sources": [
+        {"name": "Ley 27.399 - Feriados nacionales y días no laborables", "publisher": "Honorable Congreso de la Nación Argentina (texto en argentina.gob.ar; publicada en el Boletín Oficial N.º 33732 el 2017-10-18)", "legal_reference": "Ley 27.399, arts. 1 y 6 (feriados inamovibles, trasladables y regla de traslado) y art. 7 (días de promoción turística fijados por decreto: no publicados para 2027 al 2026-10-12, por eso no se incluyen)", "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27399-281835/texto"}
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "local_name": "Año Nuevo", "english_name": "New Year's Day", "basis": "fixed", "rule": "January 1", "status": "confirmed"},
+        {"date": "2027-02-08", "local_name": "Carnaval (lunes)", "english_name": "Carnival Monday", "basis": "computed", "rule": "Easter-48", "status": "confirmed"},
+        {"date": "2027-02-09", "local_name": "Carnaval (martes)", "english_name": "Carnival Tuesday", "basis": "computed", "rule": "Easter-47", "status": "confirmed"},
+        {"date": "2027-03-24", "local_name": "Día Nacional de la Memoria por la Verdad y la Justicia", "english_name": "Day of Remembrance for Truth and Justice", "basis": "fixed", "rule": "March 24", "status": "confirmed"},
+        {"date": "2027-03-26", "local_name": "Viernes Santo", "english_name": "Good Friday", "basis": "computed", "rule": "Easter-2", "status": "confirmed"},
+        {"date": "2027-04-02", "local_name": "Día del Veterano y de los Caídos en la Guerra de Malvinas", "english_name": "Malvinas Veterans and Fallen Day", "basis": "fixed", "rule": "April 2", "status": "confirmed"},
+        {"date": "2027-05-01", "local_name": "Día del Trabajador", "english_name": "Labour Day", "basis": "fixed", "rule": "May 1", "status": "confirmed"},
+        {"date": "2027-05-25", "local_name": "Día de la Revolución de Mayo", "english_name": "May Revolution Day", "basis": "fixed", "rule": "May 25", "status": "confirmed"},
+        {"date": "2027-06-20", "local_name": "Paso a la Inmortalidad del General Manuel Belgrano", "english_name": "Flag Day (Belgrano)", "basis": "fixed", "rule": "June 20", "status": "confirmed", "note": "Inamovible; falls on a Sunday in 2027."},
+        {"date": "2027-06-21", "local_name": "Paso a la Inmortalidad del General Martín Miguel de Güemes (trasladado)", "english_name": "Güemes Day (moved)", "basis": "computed", "rule": "June 17, moved by nearest-Monday rule (Tue/Wed to previous Monday, Thu/Fri to next Monday)", "status": "confirmed", "note": "June 17 is a Thursday, so the movable holiday goes to Monday June 21."},
+        {"date": "2027-07-09", "local_name": "Día de la Independencia", "english_name": "Independence Day", "basis": "fixed", "rule": "July 9", "status": "confirmed"},
+        {"date": "2027-08-16", "local_name": "Paso a la Inmortalidad del General José de San Martín (trasladado)", "english_name": "San Martín Day (moved)", "basis": "computed", "rule": "August 17, moved by nearest-Monday rule (Tue/Wed to previous Monday, Thu/Fri to next Monday)", "status": "confirmed", "note": "August 17 is a Tuesday, so the movable holiday goes to the previous Monday."},
+        {"date": "2027-10-11", "local_name": "Día del Respeto a la Diversidad Cultural (trasladado)", "english_name": "Day of Respect for Cultural Diversity (moved)", "basis": "computed", "rule": "October 12, moved by nearest-Monday rule (Tue/Wed to previous Monday, Thu/Fri to next Monday)", "status": "confirmed", "note": "October 12 is a Tuesday, so the movable holiday goes to the previous Monday."},
+        {"date": "2027-11-20", "local_name": "Día de la Soberanía Nacional", "english_name": "National Sovereignty Day", "basis": "computed", "rule": "November 20, moved by nearest-Monday rule (Tue/Wed to previous Monday, Thu/Fri to next Monday)", "status": "confirmed", "note": "November 20 is a Saturday, so it is not moved."},
+        {"date": "2027-12-08", "local_name": "Inmaculada Concepción de María", "english_name": "Immaculate Conception", "basis": "fixed", "rule": "December 8", "status": "confirmed"},
+        {"date": "2027-12-25", "local_name": "Navidad", "english_name": "Christmas Day", "basis": "fixed", "rule": "December 25", "status": "confirmed"}
+      ]
+    },
+    {
+      "code": "CO",
+      "name": "Colombia",
+      "language": "es",
+      "last_updated": "2026-10-12",
+      "sources": [
+        {"name": "Ley 51 de 1983 (Ley Emiliani) - festivos", "publisher": "Secretaría del Senado de la República de Colombia", "legal_reference": "Ley 51 de 1983, arts. 1-4; Código Sustantivo del Trabajo art. 177", "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0051_1983.html"}
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "local_name": "Año Nuevo", "english_name": "New Year's Day", "basis": "fixed", "rule": "January 1", "status": "confirmed"},
+        {"date": "2027-01-11", "local_name": "Día de los Reyes Magos", "english_name": "Epiphany (moved)", "basis": "computed", "rule": "January 6, moved to next Monday (stays if already Monday)", "status": "confirmed"},
+        {"date": "2027-03-22", "local_name": "Día de San José", "english_name": "Saint Joseph's Day (moved)", "basis": "computed", "rule": "March 19, moved to next Monday (stays if already Monday)", "status": "confirmed"},
+        {"date": "2027-03-25", "local_name": "Jueves Santo", "english_name": "Maundy Thursday", "basis": "computed", "rule": "Easter-3", "status": "confirmed"},
+        {"date": "2027-03-26", "local_name": "Viernes Santo", "english_name": "Good Friday", "basis": "computed", "rule": "Easter-2", "status": "confirmed"},
+        {"date": "2027-05-01", "local_name": "Día del Trabajo", "english_name": "Labour Day", "basis": "fixed", "rule": "May 1", "status": "confirmed"},
+        {"date": "2027-05-10", "local_name": "Ascensión del Señor", "english_name": "Ascension (moved)", "basis": "computed", "rule": "Easter+39, moved to next Monday (stays if already Monday)", "status": "confirmed"},
+        {"date": "2027-05-31", "local_name": "Corpus Christi", "english_name": "Corpus Christi (moved)", "basis": "computed", "rule": "Easter+60, moved to next Monday (stays if already Monday)", "status": "confirmed"},
+        {"date": "2027-06-07", "local_name": "Sagrado Corazón de Jesús", "english_name": "Sacred Heart (moved)", "basis": "computed", "rule": "Easter+68, moved to next Monday (stays if already Monday)", "status": "confirmed"},
+        {"date": "2027-07-05", "local_name": "San Pedro y San Pablo", "english_name": "Saints Peter and Paul (moved)", "basis": "computed", "rule": "June 29, moved to next Monday (stays if already Monday)", "status": "confirmed"},
+        {"date": "2027-07-20", "local_name": "Día de la Independencia", "english_name": "Independence Day", "basis": "fixed", "rule": "July 20", "status": "confirmed"},
+        {"date": "2027-08-07", "local_name": "Batalla de Boyacá", "english_name": "Battle of Boyacá", "basis": "fixed", "rule": "August 7", "status": "confirmed"},
+        {"date": "2027-08-16", "local_name": "La Asunción de la Virgen", "english_name": "Assumption (moved)", "basis": "computed", "rule": "August 15, moved to next Monday (stays if already Monday)", "status": "confirmed"},
+        {"date": "2027-10-18", "local_name": "Día de la Raza", "english_name": "Columbus Day / Día de la Raza (moved)", "basis": "computed", "rule": "October 12, moved to next Monday (stays if already Monday)", "status": "confirmed"},
+        {"date": "2027-11-01", "local_name": "Todos los Santos", "english_name": "All Saints' Day", "basis": "computed", "rule": "November 1, moved to next Monday (stays if already Monday)", "status": "confirmed"},
+        {"date": "2027-11-15", "local_name": "Independencia de Cartagena", "english_name": "Independence of Cartagena (moved)", "basis": "computed", "rule": "November 11, moved to next Monday (stays if already Monday)", "status": "confirmed"},
+        {"date": "2027-12-08", "local_name": "Día de la Inmaculada Concepción", "english_name": "Immaculate Conception", "basis": "fixed", "rule": "December 8", "status": "confirmed"},
+        {"date": "2027-12-25", "local_name": "Navidad", "english_name": "Christmas Day", "basis": "fixed", "rule": "December 25", "status": "confirmed"}
+      ]
+    },
+    {
+      "code": "CL",
+      "name": "Chile",
+      "language": "es",
+      "last_updated": "2026-10-12",
+      "sources": [
+        {"name": "Ley 21.357 - Día Nacional de los Pueblos Indígenas", "publisher": "Biblioteca del Congreso Nacional de Chile (LeyChile)", "legal_reference": "Ley 21.357: feriado el día del solsticio de invierno en el hemisferio sur; no fija la fecha de 2027", "url": "https://www.bcn.cl/leychile/navegar?idNorma=1161743"},
+        {"name": "Ley 19.668 - traslado del 29 de junio y del 12 de octubre", "publisher": "Biblioteca del Congreso Nacional de Chile (LeyChile)", "legal_reference": "Ley 19.668 (2000): si caen martes, miércoles o jueves pasan al lunes de esa semana; si caen viernes, al lunes de la semana siguiente", "url": "https://www.bcn.cl/leychile/navegar?idNorma=160270"},
+        {"name": "Ley 20.983 - feriado del viernes 17 de septiembre", "publisher": "Biblioteca del Congreso Nacional de Chile (LeyChile)", "legal_reference": "Ley 20.983 (2016): feriado el viernes 17 de septiembre cuando el 18 y el 19 caen sábado y domingo (caso de 2027)", "url": "https://www.bcn.cl/leychile/navegar?idNorma=1098384"},
+        {"name": "Código del Trabajo (DFL 1), artículo 35 - Día Nacional del Trabajo", "publisher": "Biblioteca del Congreso Nacional de Chile (LeyChile)", "legal_reference": "Código del Trabajo, art. 35: el 1 de mayo es feriado", "url": "https://www.bcn.cl/leychile/navegar?idNorma=207436"},
+        {"name": "Ley 20.299 - Día de las Iglesias Evangélicas y Protestantes", "publisher": "Biblioteca del Congreso Nacional de Chile (LeyChile)", "legal_reference": "Ley 20.299 (2008): feriado el 31 de octubre; si cae miércoles pasa al viernes de esa semana y si cae martes al viernes de la semana anterior", "url": "https://www.bcn.cl/leychile/navegar?idNorma=279294"},
+        {"name": "Ley 20.148 - Virgen del Carmen", "publisher": "Biblioteca del Congreso Nacional de Chile (LeyChile)", "legal_reference": "Ley 20.148 (2007): feriado el 16 de julio de cada año", "url": "https://www.bcn.cl/leychile/navegar?idNorma=257080"}
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "local_name": "Año Nuevo", "english_name": "New Year's Day", "basis": "fixed", "rule": "January 1", "status": "confirmed"},
+        {"date": "2027-03-26", "local_name": "Viernes Santo", "english_name": "Good Friday", "basis": "computed", "rule": "Easter-2", "status": "confirmed"},
+        {"date": "2027-03-27", "local_name": "Sábado Santo", "english_name": "Holy Saturday", "basis": "computed", "rule": "Easter-1", "status": "confirmed"},
+        {"date": "2027-05-01", "local_name": "Día Nacional del Trabajo", "english_name": "Labour Day", "basis": "fixed", "rule": "May 1", "status": "confirmed"},
+        {"date": "2027-05-21", "local_name": "Día de las Glorias Navales", "english_name": "Navy Day", "basis": "fixed", "rule": "May 21", "status": "confirmed"},
+        {"date": "2027-06-20", "local_name": "Día Nacional de los Pueblos Indígenas", "english_name": "Indigenous Peoples' Day", "basis": "published", "rule": "Day of the June solstice in Chile (Ley 21.357); astronomical date, not recomputed by the validator", "status": "pending_official_publication", "note": "Ley 21.357 sets the rule (the day of the winter solstice) but no 2027 date; the Ministerio del Interior y Seguridad Pública publishes the official list, so the date stays pending."},
+        {"date": "2027-06-28", "local_name": "San Pedro y San Pablo (trasladado)", "english_name": "Saints Peter and Paul (moved)", "basis": "computed", "rule": "June 29, moved by Ley 19.668 (Tue/Wed/Thu to the Monday of the same week, Fri to the Monday of the next week)", "status": "confirmed", "note": "June 29 is a Tuesday, so Ley 19.668 moves it to Monday June 28."},
+        {"date": "2027-07-16", "local_name": "Día de la Virgen del Carmen", "english_name": "Our Lady of Mount Carmel", "basis": "fixed", "rule": "July 16", "status": "confirmed"},
+        {"date": "2027-08-15", "local_name": "Asunción de la Virgen", "english_name": "Assumption", "basis": "fixed", "rule": "August 15", "status": "confirmed"},
+        {"date": "2027-09-17", "local_name": "Feriado adicional de Fiestas Patrias (viernes)", "english_name": "Extra Independence Day holiday (Friday)", "basis": "published", "rule": "Friday September 17 when September 18 and 19 fall on Saturday and Sunday (Ley 20.983)", "status": "confirmed", "note": "In 2027 September 18 is a Saturday and September 19 a Sunday, so Ley 20.983 makes Friday September 17 a holiday."},
+        {"date": "2027-09-18", "local_name": "Independencia Nacional", "english_name": "Independence Day", "basis": "fixed", "rule": "September 18", "status": "confirmed"},
+        {"date": "2027-09-19", "local_name": "Día de las Glorias del Ejército", "english_name": "Army Day", "basis": "fixed", "rule": "September 19", "status": "confirmed"},
+        {"date": "2027-10-11", "local_name": "Encuentro de Dos Mundos (trasladado)", "english_name": "Meeting of Two Worlds (moved)", "basis": "computed", "rule": "October 12, moved by Ley 19.668 (Tue/Wed/Thu to the Monday of the same week, Fri to the Monday of the next week)", "status": "confirmed", "note": "October 12 is a Tuesday, so Ley 19.668 moves it to Monday October 11."},
+        {"date": "2027-10-31", "local_name": "Día de las Iglesias Evangélicas y Protestantes", "english_name": "Reformation Day (Evangelical and Protestant Churches)", "basis": "fixed", "rule": "October 31", "status": "confirmed", "note": "Ley 20.299 moves it only when it falls on a Tuesday or Wednesday; in 2027 it is a Sunday, so it is not moved."},
+        {"date": "2027-11-01", "local_name": "Día de Todos los Santos", "english_name": "All Saints' Day", "basis": "fixed", "rule": "November 1", "status": "confirmed"},
+        {"date": "2027-12-08", "local_name": "Inmaculada Concepción", "english_name": "Immaculate Conception", "basis": "fixed", "rule": "December 8", "status": "confirmed"},
+        {"date": "2027-12-25", "local_name": "Navidad", "english_name": "Christmas Day", "basis": "fixed", "rule": "December 25", "status": "confirmed"}
+      ]
+    },
+    {
+      "code": "PE",
+      "name": "Peru",
+      "language": "es",
+      "last_updated": "2026-10-12",
+      "sources": [
+        {"name": "Ley 31530 - artículo 6 del Decreto Legislativo 713 (feriados nacionales)", "publisher": "Diario Oficial El Peruano (Congreso de la República)", "legal_reference": "Ley 31530, art. 2 (2022-07-26): texto del art. 6 del Decreto Legislativo 713 con Año Nuevo, Jueves y Viernes Santo (movibles), 1 mayo, 29 junio, 28 y 29 julio, 6 agosto, 30 agosto, 8 octubre, 1 noviembre, 8 y 9 diciembre, 25 diciembre", "url": "https://busquedas.elperuano.pe/dispositivo/NL/2089960-2"},
+        {"name": "Ley 31788 - Batalla de Arica y Día de la Bandera", "publisher": "Diario Oficial El Peruano (Congreso de la República)", "legal_reference": "Ley 31788 (2023-06-15): agrega el 7 de junio al art. 6 del Decreto Legislativo 713", "url": "https://busquedas.elperuano.pe/dispositivo/NL/2187453-1"},
+        {"name": "Ley 31822 - Día de la Fuerza Aérea del Perú (23 de julio)", "publisher": "Diario Oficial El Peruano (nota periodística que cita la ley; la página de la ley no se pudo abrir)", "legal_reference": "Ley 31822 (2023): declara feriado nacional el 23 de julio de cada año; por eso la fecha sigue pendiente", "url": "https://www.elperuano.pe/noticia/248493-feriado-23-de-julio-que-se-celebra-hoy-martes-en-el-peru"}
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "local_name": "Año Nuevo", "english_name": "New Year's Day", "basis": "fixed", "rule": "January 1", "status": "confirmed"},
+        {"date": "2027-03-25", "local_name": "Jueves Santo", "english_name": "Maundy Thursday", "basis": "computed", "rule": "Easter-3", "status": "confirmed"},
+        {"date": "2027-03-26", "local_name": "Viernes Santo", "english_name": "Good Friday", "basis": "computed", "rule": "Easter-2", "status": "confirmed"},
+        {"date": "2027-05-01", "local_name": "Día del Trabajo", "english_name": "Labour Day", "basis": "fixed", "rule": "May 1", "status": "confirmed"},
+        {"date": "2027-06-07", "local_name": "Batalla de Arica y Día de la Bandera", "english_name": "Battle of Arica and Flag Day", "basis": "fixed", "rule": "June 7", "status": "confirmed"},
+        {"date": "2027-06-29", "local_name": "San Pedro y San Pablo", "english_name": "Saints Peter and Paul", "basis": "fixed", "rule": "June 29", "status": "confirmed"},
+        {"date": "2027-07-23", "local_name": "Día de la Fuerza Aérea del Perú", "english_name": "Peruvian Air Force Day", "basis": "fixed", "rule": "July 23", "status": "pending_official_publication", "note": "Ley 31822 declares 23 July a national holiday every year according to an El Peruano news article; the law's own page could not be opened, so the date stays pending."},
+        {"date": "2027-07-28", "local_name": "Fiestas Patrias", "english_name": "Independence Day", "basis": "fixed", "rule": "July 28", "status": "confirmed"},
+        {"date": "2027-07-29", "local_name": "Fiestas Patrias", "english_name": "Independence Day (second day)", "basis": "fixed", "rule": "July 29", "status": "confirmed"},
+        {"date": "2027-08-06", "local_name": "Batalla de Junín", "english_name": "Battle of Junín", "basis": "fixed", "rule": "August 6", "status": "confirmed"},
+        {"date": "2027-08-30", "local_name": "Santa Rosa de Lima", "english_name": "Saint Rose of Lima", "basis": "fixed", "rule": "August 30", "status": "confirmed"},
+        {"date": "2027-10-08", "local_name": "Combate de Angamos", "english_name": "Battle of Angamos", "basis": "fixed", "rule": "October 8", "status": "confirmed"},
+        {"date": "2027-11-01", "local_name": "Día de Todos los Santos", "english_name": "All Saints' Day", "basis": "fixed", "rule": "November 1", "status": "confirmed"},
+        {"date": "2027-12-08", "local_name": "Inmaculada Concepción", "english_name": "Immaculate Conception", "basis": "fixed", "rule": "December 8", "status": "confirmed"},
+        {"date": "2027-12-09", "local_name": "Batalla de Ayacucho", "english_name": "Battle of Ayacucho", "basis": "fixed", "rule": "December 9", "status": "confirmed"},
+        {"date": "2027-12-25", "local_name": "Navidad", "english_name": "Christmas Day", "basis": "fixed", "rule": "December 25", "status": "confirmed"}
+      ]
+    },
+    {
+      "code": "ES",
+      "name": "Spain (national holidays only)",
+      "language": "es",
+      "last_updated": "2026-10-12",
+      "sources": [
+        {"name": "Resolución de 17 de octubre de 2025, de la Dirección General de Trabajo, relación de fiestas laborales para 2026 (precedente)", "publisher": "Boletín Oficial del Estado (BOE)", "legal_reference": "BOE-A-2025-21667 (publicada el 2025-10-28): la lista de 2026 marca como no sustituibles 1 enero, Viernes Santo, 1 mayo, 15 agosto, 12 octubre, 8 diciembre y 25 diciembre; la resolución de 2027 no estaba publicada al 2026-10-12, por eso seis fechas figuran como pendientes", "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-21667"}
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "local_name": "Año Nuevo", "english_name": "New Year's Day", "basis": "fixed", "rule": "January 1", "status": "confirmed"},
+        {"date": "2027-01-06", "local_name": "Epifanía del Señor", "english_name": "Epiphany", "basis": "fixed", "rule": "January 6", "status": "pending_official_publication"},
+        {"date": "2027-03-26", "local_name": "Viernes Santo", "english_name": "Good Friday", "basis": "computed", "rule": "Easter-2", "status": "pending_official_publication"},
+        {"date": "2027-05-01", "local_name": "Fiesta del Trabajo", "english_name": "Labour Day", "basis": "fixed", "rule": "May 1", "status": "confirmed"},
+        {"date": "2027-08-15", "local_name": "Asunción de la Virgen", "english_name": "Assumption", "basis": "fixed", "rule": "August 15", "status": "pending_official_publication", "note": "Falls on a Sunday; the yearly BOE resolution and each autonomous community decide whether it moves to Monday, August 16."},
+        {"date": "2027-10-12", "local_name": "Fiesta Nacional de España", "english_name": "National Day of Spain", "basis": "fixed", "rule": "October 12", "status": "confirmed"},
+        {"date": "2027-11-01", "local_name": "Todos los Santos", "english_name": "All Saints' Day", "basis": "fixed", "rule": "November 1", "status": "pending_official_publication"},
+        {"date": "2027-12-06", "local_name": "Día de la Constitución Española", "english_name": "Constitution Day", "basis": "fixed", "rule": "December 6", "status": "pending_official_publication"},
+        {"date": "2027-12-08", "local_name": "Inmaculada Concepción", "english_name": "Immaculate Conception", "basis": "fixed", "rule": "December 8", "status": "pending_official_publication"},
+        {"date": "2027-12-25", "local_name": "Natividad del Señor", "english_name": "Christmas Day", "basis": "fixed", "rule": "December 25", "status": "confirmed"}
+      ]
+    },
+    {
+      "code": "BR",
+      "name": "Brazil (national holidays)",
+      "language": "pt",
+      "last_updated": "2026-10-12",
+      "sources": [
+        {"name": "Lei nº 10.607/2002 (feriados nacionais)", "publisher": "Presidência da República / Palácio do Planalto", "legal_reference": "Lei 10.607/2002 (altera a Lei 662/1949): 1º jan, 21 abr, 1º mai, 7 set, 12 out, 2 nov, 15 nov, 25 dez", "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10607.htm"},
+        {"name": "Lei nº 9.093/1995, art. 2º (Sexta-Feira da Paixão)", "publisher": "Presidência da República / Palácio do Planalto", "legal_reference": "Lei 9.093/1995, art. 2º, II", "url": "https://www.planalto.gov.br/ccivil_03/leis/l9093.htm"},
+        {"name": "Lei nº 14.759/2023 (Dia Nacional de Zumbi e da Consciência Negra)", "publisher": "Presidência da República / Palácio do Planalto", "legal_reference": "Lei 14.759/2023 (feriado nacional em 20 de novembro)", "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm"}
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "local_name": "Confraternização Universal", "english_name": "New Year's Day", "basis": "fixed", "rule": "January 1", "status": "confirmed"},
+        {"date": "2027-03-26", "local_name": "Sexta-Feira da Paixão", "english_name": "Good Friday", "basis": "computed", "rule": "Easter-2", "status": "confirmed"},
+        {"date": "2027-04-21", "local_name": "Tiradentes", "english_name": "Tiradentes Day", "basis": "fixed", "rule": "April 21", "status": "confirmed"},
+        {"date": "2027-05-01", "local_name": "Dia do Trabalho", "english_name": "Labour Day", "basis": "fixed", "rule": "May 1", "status": "confirmed"},
+        {"date": "2027-09-07", "local_name": "Independência do Brasil", "english_name": "Independence Day", "basis": "fixed", "rule": "September 7", "status": "confirmed"},
+        {"date": "2027-10-12", "local_name": "Nossa Senhora Aparecida", "english_name": "Our Lady of Aparecida", "basis": "fixed", "rule": "October 12", "status": "confirmed"},
+        {"date": "2027-11-02", "local_name": "Finados", "english_name": "All Souls' Day", "basis": "fixed", "rule": "November 2", "status": "confirmed"},
+        {"date": "2027-11-15", "local_name": "Proclamação da República", "english_name": "Republic Proclamation Day", "basis": "fixed", "rule": "November 15", "status": "confirmed"},
+        {"date": "2027-11-20", "local_name": "Dia Nacional de Zumbi e da Consciência Negra", "english_name": "Black Awareness Day", "basis": "fixed", "rule": "November 20", "status": "confirmed"},
+        {"date": "2027-12-25", "local_name": "Natal", "english_name": "Christmas Day", "basis": "fixed", "rule": "December 25", "status": "confirmed"}
+      ]
+    },
+    {
+      "code": "PT",
+      "name": "Portugal",
+      "language": "pt",
+      "last_updated": "2026-10-12",
+      "sources": [
+        {"name": "Código do Trabalho (Lei n.º 7/2009), artigo 234.º - Feriados obrigatórios", "publisher": "Diário da República Eletrónico (INCM)", "legal_reference": "Lei 7/2009, art. 234.º, n.º 1, na redação da Lei 23/2012 e da Lei 8/2016 (reposição de 5 de outubro, 1 de novembro, 1 de dezembro e Corpo de Deus)", "url": "https://diariodarepublica.pt/dr/detalhe/lei/23-2012-178501"}
+      ],
+      "holidays": [
+        {"date": "2027-01-01", "local_name": "Ano Novo", "english_name": "New Year's Day", "basis": "fixed", "rule": "January 1", "status": "confirmed"},
+        {"date": "2027-03-26", "local_name": "Sexta-Feira Santa", "english_name": "Good Friday", "basis": "computed", "rule": "Easter-2", "status": "confirmed"},
+        {"date": "2027-03-28", "local_name": "Páscoa", "english_name": "Easter Sunday", "basis": "computed", "rule": "Easter+0", "status": "confirmed"},
+        {"date": "2027-04-25", "local_name": "Dia da Liberdade", "english_name": "Freedom Day", "basis": "fixed", "rule": "April 25", "status": "confirmed"},
+        {"date": "2027-05-01", "local_name": "Dia do Trabalhador", "english_name": "Labour Day", "basis": "fixed", "rule": "May 1", "status": "confirmed"},
+        {"date": "2027-05-27", "local_name": "Corpo de Deus", "english_name": "Corpus Christi", "basis": "computed", "rule": "Easter+60", "status": "confirmed"},
+        {"date": "2027-06-10", "local_name": "Dia de Portugal, de Camões e das Comunidades Portuguesas", "english_name": "Portugal Day", "basis": "fixed", "rule": "June 10", "status": "confirmed"},
+        {"date": "2027-08-15", "local_name": "Assunção de Nossa Senhora", "english_name": "Assumption", "basis": "fixed", "rule": "August 15", "status": "confirmed"},
+        {"date": "2027-10-05", "local_name": "Implantação da República", "english_name": "Republic Day", "basis": "fixed", "rule": "October 5", "status": "confirmed"},
+        {"date": "2027-11-01", "local_name": "Dia de Todos os Santos", "english_name": "All Saints' Day", "basis": "fixed", "rule": "November 1", "status": "confirmed"},
+        {"date": "2027-12-01", "local_name": "Restauração da Independência", "english_name": "Restoration of Independence", "basis": "fixed", "rule": "December 1", "status": "confirmed"},
+        {"date": "2027-12-08", "local_name": "Imaculada Conceição", "english_name": "Immaculate Conception", "basis": "fixed", "rule": "December 8", "status": "confirmed"},
+        {"date": "2027-12-25", "local_name": "Natal", "english_name": "Christmas Day", "basis": "fixed", "rule": "December 25", "status": "confirmed"}
+      ]
+    }
+  ]
+}
